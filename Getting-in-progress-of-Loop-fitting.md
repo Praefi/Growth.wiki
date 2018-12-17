@@ -1,0 +1,1 @@
+I am trying to reduce the amount of code by preparing the varibles, so i can use a loop to realise all players turns in one loop. 
